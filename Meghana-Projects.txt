@@ -1,0 +1,7 @@
+project link: https://my-site-tkbx0phz-rishiowda143.wix-vibe.com/
+
+Time Vault is a web application that allows users to preserve their memories by storing photos,
+ notes, videos, or voice messages and locking them until a chosen future date such as 1, 5, or 10 years. 
+Once a capsule is created, its contents remain securely locked and cannot be accessed until the unlock day, creating a sense of anticipation and emotional connection. 
+On the scheduled date, the capsule is automatically unlocked and the user receives a nostalgic surprise, reliving moments from their past.
+ The application focuses on privacy, emotional design, and simplicity, making it ideal for students, couples, and families who want to capture meaningful moments and rediscover them in the future.
